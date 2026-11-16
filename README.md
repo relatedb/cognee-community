@@ -101,6 +101,7 @@ poetry run python ./examples/example.py
 | `cognee-community-vector-adapter-weaviate`   | Vector   | Weaviate vector database adapter for cognee        |
 | `cognee-community-graph-adapter-memgraph`    | Graph    | Memgraph graph database adapter for cognee         |
 | `cognee-community-graph-adapter-networkx`    | Graph    | Networkx graph database adapter for cognee         |
+| `cognee-community-graph-adapter-relate`      | Graph    | Embedded Relate graph database adapter for cognee  |
 | `cognee-community-graph-adapter-spanner`    | Graph    | Google Cloud Spanner (Spanner Graph) adapter for cognee |
 | `cognee-community-graph-adapter-turingdb`   | Graph    | TuringDB graph database adapter for cognee         |
 | `cognee-community-graph-adapter-typedb`     | Graph    | TypeDB graph database adapter for cognee           |

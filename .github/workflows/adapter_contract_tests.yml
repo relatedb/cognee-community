@@ -42,6 +42,7 @@ jobs:
           - packages/graph/memgraph
           - packages/graph/networkx
           - packages/graph/pggraph
+          - packages/graph/relate
           - packages/graph/spanner
           - packages/graph/turbopuffer
           - packages/graph/turingdb
