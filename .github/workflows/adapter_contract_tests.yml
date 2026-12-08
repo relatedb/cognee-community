@@ -64,6 +64,7 @@ jobs:
           - packages/hybrid/duckdb
           - packages/hybrid/falkordb
           - packages/hybrid/helixdb
+          - packages/hybrid/neptune
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
